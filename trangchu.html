@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="https://www.thegioididong.com/favicon_TGDD.ico" type="image/x-icon">
+    <title>Thế giới di động</title>
+
+  
+  </head>
+  <body>
+    <header>
+      <img src="anh2.png" alt="" style="width: auto" />
+    </header>
+
+    <nav>
+  <div class="container">
+    <ul>
+      <li>
+        <a href="#"><img style="width: 150px" src="logo.png" alt="Logo" /></a>
+      </li>
+      <li id="adress-form">
+        <a href="#">Hồ Chí Minh <i class="fas fa-sort-down"></i></a>
+        
+      </li>
+      <div class="adress-form">
+          <div class="adress-form-content">
+            <h2>Chọn đầy đủ địa chỉ nhận hàng <span id="adress-close">X đóng</span></h2>
+            <form action="">
+              <p>Chọn địa chỉ nhận hàng</p>
+              <select name="" id="">
+                <option value="#">--Chọn địa điểm--</option>
+                <option value="#">Đà Nẵng</option>
+              </select>
+              <select name="" id="">
+                <option value="#">--Chọn Quận/Huyện--</option>
+                <option value="#">Hải Châu</option>
+              </select>
+              <select name="" id="">
+                <option value="#">--Chọn Phường--</option>
+                <option value="#">Phước Ninh</option>
+              </select>
+              <button type="submit">Xác nhận</button>
+            </form>
+          </div>
+        </div>
+      <li>
+        <input type="text" placeholder="Bạn tìm gì..." />
+        <i class="fas fa-search"></i>
+      </li>
+      <li>
+        <a href="jsgiohang/giohang.html"><button><i class="fas fa-shopping-cart"></i> Giỏ hàng</button></a>
+      </li>
+  
+      <li><a href="#">Lịch sử đơn hàng</a></li>
+      <li><a href="#"><span>.</span> Mua thẻ nạp ngay!</a></li>
+      <li><a href="#">24h Công nghệ</a></li>
+      <li><a href="#">Hỏi đáp</a></li>
+      <li><a href="#">Game app</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <section class="menu-bar">
+      <div class="container">
+        <div class="menu-bar-content">
+          <ul>
+            <li>
+              <a href=""><i class="fas fa-mobile-alt"></i> Điện thoại</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-laptop"></i> Laptop</a>
+            </li>
+            <li>
+              <a href=""><i class="fa-solid fa-headphones"></i> Phụ kiện</a>
+              <i class="fas fa-sort-down"></i>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">Sạc dự phòng</a></li>
+                  <li><a href="#">Sạc, Cáp</a></li>
+                  <li><a href="#">Ốp điện thoại</a></li>
+                  <li><a href="#">Dây đồng hồ</a></li>
+                  <li><a href="#">Loa</a></li>
+                  <li><a href="#">Tai nghe bluetooth</a></li>
+                </ul>
+              </div>
+            </li>
+
+            <li>
+              <a href=""><i class="fa-solid fa-clock"></i> Đồng hồ</a>
+            </li>
+            <li>
+              <a href=""><i class="fa-solid fa-watch-smart"></i> Smartwatch</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-tablet"></i> Tablet</a>
+            </li>
+            <li>
+              <a href="">Máy cũ, thu cũ</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">Thu cũ đổi mới</a></li>
+                  <li><a href="#">Thu cũ đổi mới</a></li>
+                  
+                </ul>
+              </div>
+              <i class="fas fa-sort-down"></i>
+            </li>
+            <li>
+              <a href="">Màn hình, Máy in</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">Máy tính để bàn</a></li>
+                  <li><a href="#">Màn hình máy tính</a></li>
+                  <li><a href="#">Máy in</a></li>
+                  <li><a href="#">Mực in</a></li>
+                  <li><a href="#">Phần mềm</a></li>
+                  <li><a href="#">Gía treo màn hình</a></li>
+                </ul>
+              </div>
+              <i class="fas fa-sort-down"></i>
+            </li>
+            <li>
+              <a href="">Sim, thẻ cào</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">Sim, thẻ cào</a></li>
+                  <li><a href="#">eSim du lịch</a></li>
+                  
+                </ul>
+              </div>
+              <i class="fas fa-sort-down"></i>
+            </li>
+            <li>
+              <a href="">Dịch vụ tiện ích</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">Đóng tiền điện </a></li>
+                  <li><a href="#">Đóng tiền nước</a></li>
+                  <li><a href="#">Đóng tiền trả góp</a></li>
+                  <li><a href="#">Thẻ cào điện thoại</a></li>
+                  <li><a href="#">Mua gói data</a></li>
+                  
+                </ul>
+              </div>
+              <i class="fas fa-sort-down"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+ 
+    <img
+      src="anh3.png"
+      alt="Ảnh "
+      style="width: 100%; height: auto"
+    />
+
+      </div>
+    </section>
+    <section class="slider-product-one">
+      <div class="container">
+        <div class="slider-product-one-content">
+          <div class="slider-product-one-content-title">
+            <h2>Săn Sale Mỗi Ngày</h2>
+          </div>
+          <div class="slider-product-one-content-items">
+            <div class="slider-product-one-content-item">
+              <img src="img/imgtrangchu/iphone-16-pro-max-sa-mac-thumb-1-600x600.jpg" alt="">
+              <div class="slider-product-one-content-item-text">
+               <a href="chitietsp.html"> <li><img src="08d2c3c05dc038b4f4bd8291d574484c.png" alt=""><p>Mừng giỗ tổ </p></li></a>
+                <li>Iphone 16 Pro 1TB</li>
+                <li> 38.790.00đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+            </div>
+            <div class="slider-product-one-content-item">
+              <img src="img/imgtrangchu/iphone-16-pro-titan-den.png" alt="">
+              <div class="slider-product-one-content-item-text">
+                <li><img src="08d2c3c05dc038b4f4bd8291d574484c.png" alt=""><p>Mừng giỗ tổ </p></li>
+                <li>iphone 16 Pro 1TB</li>
+                <li> 38.790.00đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+            </div>
+            <div class="slider-product-one-content-item">
+              <img src="img/imgtrangchu/iphone-16-pink-600x600.png" alt="">
+              <div class="slider-product-one-content-item-text">
+                <li><img src="08d2c3c05dc038b4f4bd8291d574484c.png" alt=""><p>Mừng giỗ tổ </p></li>
+                <li>iphone 15 Pro 1TB</li>
+                <li> 38.790.00đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+            </div>
+            <div class="slider-product-one-content-item">
+              <img src="img/imgtrangchu/iphone-16e-white-thumb-600x600.jpg" alt="">
+              <div class="slider-product-one-content-item-text">
+                <li><img src="08d2c3c05dc038b4f4bd8291d574484c.png" alt=""><p>Mừng giỗ tổ </p></li>
+                <li>iphone 16 Plus 1TB</li>
+                <li> 38.790.00đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+            </div>
+            <div class="slider-product-one-content-item">
+              <img src="img/imgtrangchu/iphone-13-midnight-2-600x600.jpg" alt="">
+              <div class="slider-product-one-content-item-text">
+                <li><img src="08d2c3c05dc038b4f4bd8291d574484c.png" alt=""><p>Mừng giỗ tổ </p></li>
+                <li>iphone 16 Pro 1TB</li>
+                <li> 38.790.00đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+            </div>
+
+          </div>
+        </div>  
+      </div>
+    </section>
+  <!---------------slider------------>    
+  <section class="slider">
+    <div class="container">
+        <div class="slider-content">
+          <div class="slider-content-left">
+            <div class="slider-content-left-top-container">
+              <div class="slider-content-left-top">
+                <a href=""><img src="slider.png" alt=""></a>
+                <a href=""><img src="silder2.png" alt=""></a>x
+                <a href=""><img src="silider3.png" alt=""></a>
+                <a href=""><img src="slider4.png" alt=""></a>
+                <a href=""><img src="slider1.png" alt=""></a>
+               
+                
+              </div>
+              <div class="slider-content-left-top-btn">
+                <i class="fa-solid fa-circle-chevron-left"></i>
+                <i class="fa-solid fa-circle-chevron-right"></i>
+              </div>
+
+            </div>
+           
+            <div class="slider-content-left-bottom">
+              <li class="active">Tiêu đề 1</li>
+              <li>Tiêu đề 1</li>
+              <li>Tiêu đề 1</li>
+              <li>Tiêu đề 1</li>
+              <li>Tiêu đề 1</li>
+            </div>
+
+          </div>
+          <div class="slider-content-right">
+            <li><a href=""><img src="right1.png" alt=""></a></li>
+            <li><a href=""><img src="right2.png" alt=""></a></li>
+            <li><a href=""><img src="right3.png" alt=""></a></li>
+            <li><a href=""><img src="right4.png" alt=""></a></li>
+          </div>
+
+        </div>
+    </div>
+  </section>
+  
+  <!---------------product Gallery-->
+<section class="product-gallery-one">
+  <div class="container">
+    <div class="product-gallery-one-content">
+      <div class="product-gallery-one-content-title">
+        <br>
+        <br>
+        <h2>Gợi ý cho bạn</h2>
+<br>
+      </div>
+      <div class="product-gallery-one-content-product">
+        <div class="product-gallery-one-content-product-item">
+          <img src="ss a56.jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>iphone 16 Pro 1TB</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/vivo-y19s-pro-bac-thumb-600x600.jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>vivo y19</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/honor-400-vang-thumbn-600x600.jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>Honor 400</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/samsung-galaxy-s25-edge-5g-512gb-(8).jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>Samsung s25</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/xiaomi-redmi-note-14-pro-(74).jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>redmi note 14</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/tecno-spark-30-white-thumb-638761785148564781-600x600.jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>Tecno</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/masstel-s9-gold-thumb-600x600.jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>masstel</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/samsung-galaxy-a06-5g-6gb-128gb-(8).jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>iphone 16 Pro 1TB</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/samsung-galaxy-s25-ultra-(68).jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>Samsung s25utral</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        <div class="product-gallery-one-content-product-item">
+          <img src="img/imgtrangchu/xiaomi-15-ultra-trang-(22).jpg" alt="">
+              <div class="product-gallery-one-content-product-item-text">
+                <li><img src="mungngayle.png" alt=""><p>Mừng ngày của mẹ </p></li>
+                <li>xiaomi 15</li>
+                <li> 38.790.000đ</li>
+                <li>43.000.000đ</li>
+                <li>Quà 500.000đ</li>
+                <li>
+                  <i class="fa-solid fa-star"></i>4.9 Đã bán 119,8k
+                </li>
+              </div>
+        </div>
+        
+        
+
+      </div>
+      
+    </div>
+  </div>
+</section>
+ <!-----------footer------>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Tổng đài hỗ trợ</h3>
+      <p>Gọi mua: <span class="hotline">1900 232 460</span> (8:00 - 21:30)</p>
+      <p>Khiếu nại: <span class="hotline">1800.1062</span> (8:00 - 21:30)</p>
+      <p>Bảo hành: <span class="hotline">1900 232 464</span> (8:00 - 21:00)</p>
+    </div>
+    <div class="footer-col">
+      <h3>Về công ty</h3>
+      <p><a href="#">Giới thiệu công ty (MWG.vn)</a></p>
+      <p><a href="#">Tuyển dụng</a></p>
+      <p><a href="#">Gửi góp ý, khiếu nại</a></p>
+      <p><a href="#">Tìm siêu thị (2.955 shop)</a></p>
+    </div>
+    <div class="footer-col">
+      <h3>Thông tin khác</h3>
+      <p><a href="#">Tích điểm Quà tặng VIP</a></p>
+      <p><a href="#">Lịch sử mua hàng</a></p>
+      <p><a href="#">Đăng ký bán hàng CTV chiết khấu cao</a></p>
+      <p><a href="#">Tìm hiểu về mua trả chậm</a></p>
+      <p><a href="#">Chính sách bảo hành</a></p>
+      <p><a href="#">Xem thêm <span>&#9662;</span></a></p>
+    </div>
+    <div class="footer-col brand-logos">
+      <h3>Website cùng tập đoàn</h3>
+      <div class="logo-row">
+        <img src="footertopzone.png" alt="TopZone">
+        <img src="footerdien-may-xanh.png" alt="Điện Máy Xanh">
+        <img src="footerbach-hoa-xanh.png" alt="Bách Hóa Xanh">
+        <img src="footernha-thuoc-an-khang.png" alt="An Khang">
+      </div>
+      
+     
+    </div>
+  </div>
+</footer>
+
+  <script src="scrip.js"></script>
+  </body>
+</html>

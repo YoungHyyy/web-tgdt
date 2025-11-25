@@ -1,0 +1,129 @@
+/* Reset & Layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Product Section */
+.product-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.product-item {
+  width: calc(20% - 16px);
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+.product-item:hover {
+  transform: translateY(-5px);
+}
+.product-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+.product-items-text {
+  margin-top: 12px;
+  text-align: center;
+}
+.product-items-text p {
+  font-size: 16px;
+  color: #e53935;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+.product-items-text h1 {
+  font-size: 16px;
+  color: #333;
+}
+.product-item button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #ff6f00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.product-item button:hover {
+  background-color: #e65100;
+}
+
+/* Cart Section */
+.cart {
+  width: 70%;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.cart h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+.cart table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.cart table thead tr {
+  background-color: #f5f5f5;
+}
+.cart table thead th {
+  text-align: left;
+  padding: 12px;
+  font-size: 16px;
+  color: #666;
+}
+.cart table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 15px;
+  color: #444;
+}
+.cart table tbody td img {
+  width: 60px;
+  margin-right: 10px;
+  border-radius: 5px;
+}
+.cart input[type="number"] {
+  width: 50px;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+.cart table tbody td:last-child {
+  color: #e53935;
+  font-weight: bold;
+  cursor: pointer;
+}
+.price-total {
+  text-align: right;
+  margin-top: 20px;
+}
+.price-total p {
+  font-size: 18px;
+  color: #222;
+}
